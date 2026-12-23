@@ -2,7 +2,7 @@
 
 This repository contains the analysis code, configuration, data dictionary and a synthetic example dataset for the article
 
-> Gönül Kara, Leyla Özgür Polat. Missing-Data Governance in Real-World Cardiovascular Case Identification from Routine Hospital Records: Effects on Machine-Learning Performance and Interpretability. *BMC Medical Informatics and Decision Making* (volume, article number and DOI will be added on publication).
+> Kara, G., Polat, L.Ö. Missing-data governance in real-world cardiovascular case identification from routine hospital records: effects on machine-learning performance and interpretability. BMC Med Inform Decis Mak (2026). https://doi.org/10.1186/s12911-026-03976-2
 
 Repository: `https://github.com/lozgurpau/cvd-missing-data-governance` · License: MIT ([LICENSE](LICENSE)) · Citation metadata: [CITATION.cff](CITATION.cff) · Changes: [CHANGELOG.md](CHANGELOG.md)
 
